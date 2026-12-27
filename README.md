@@ -8,7 +8,9 @@
 
 DeepTrace AI turns a research question into a structured report. It searches the web, reads a selected source in depth, writes a report, and reviews the draft for gaps. You can inspect the evidence behind the report and see where the critic recommends further research.
 
-![DeepTrace AI workspace with the question editor, interactive 3D agent sphere, and suggested topics](docs/deeptrace.png)
+---
+
+LIVE WEBSITE - [https://multi-agent-ai-research-system-1.streamlit.app/]
 
 ---
 
